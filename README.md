@@ -25,7 +25,7 @@ Pick the platform you want to use. If your OpenClaw gateway is broken and you ne
 
 2. Run this command to download the support agent (creates a new folder in your home directory):
    ```bash
-   git clone https://github.com/YOUR_USERNAME/openclaw-support.git ~/openclaw-support
+   git clone https://github.com/AntonSimanikhin-cida/openclaw-support.git ~/openclaw-support
    ```
 
 3. Move into that folder:
@@ -62,7 +62,7 @@ Pick the platform you want to use. If your OpenClaw gateway is broken and you ne
 
 2. Run this command to download the support agent:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/openclaw-support.git ~/openclaw-support
+   git clone https://github.com/AntonSimanikhin-cida/openclaw-support.git ~/openclaw-support
    ```
 
 3. Open Cursor
@@ -89,7 +89,7 @@ Pick the platform you want to use. If your OpenClaw gateway is broken and you ne
 
 2. Run this command to download the support agent into OpenClaw's workspace area:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/openclaw-support.git ~/.openclaw/workspace-support
+   git clone https://github.com/AntonSimanikhin-cida/openclaw-support.git ~/.openclaw/workspace-support
    ```
 
 3. Register it as a new agent:
@@ -126,7 +126,7 @@ Pick the platform you want to use. If your OpenClaw gateway is broken and you ne
 {
   "agents": {
     "defaults": {
-      "heartbeat": { "every": "6h", "target": "last" }
+      "heartbeat": { "every": "168h", "target": "last" }
     }
   }
 }
